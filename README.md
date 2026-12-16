@@ -1,4 +1,4 @@
-![1bit-JS](./Halloween-1bit-JS.png)
+![1bit-JS](./1bit-JS-banner.png)
 
 I'm a **full-stack developer connecting industrial devices with web and mobile services**.
 
