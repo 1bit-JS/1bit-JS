@@ -1,4 +1,4 @@
-![1bit-JS](1bit-JS-banner-compact.png)
+![1bit-JS](1bit-JS-banner-christmas.png)
 
 I build **dashboards and field service apps** that connect industrial equipment to the people who install and maintain it.
 
